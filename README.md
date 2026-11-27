@@ -3,7 +3,7 @@
 <h1 align="center">Hi 👋, I'm Mattia Sacchi</h1>
 <h3 align="center">A automotive software developer from Italy</h3>
 
-- 📫 How to reach me **mattiasacchi2002@gmail.com**
+- 📫 How to reach me **mattiasacchi@tuta.io**
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mattia-sacchi&label=Profile%20views&color=0e75b6&style=flat" alt="mattia-sacchi" /> </p>
 
